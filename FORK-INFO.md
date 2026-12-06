@@ -1,6 +1,6 @@
 # SwiftDiv's fork of LZ4
 
-This is [SwiftDiv](https://github.com/SwiftDiv)'s fork of [LZ4](https://github.com/lz4/lz4), which adds a Swift package to the library. SwiftDiv uses it to compress its cassettes.
+This is [SwiftDuet](https://github.com/SwiftDuet)'s fork of [LZ4](https://github.com/lz4/lz4), which adds a Swift package to the library. SwiftDuet uses it to compress its cassettes.
 
 ## What the fork adds
 
