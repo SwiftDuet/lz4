@@ -1,6 +1,6 @@
 # LZ4 for Swift
 
-This is [SwiftDiv](https://github.com/SwiftDiv)'s fork of [LZ4](https://github.com/lz4/lz4), Yann Collet's lossless compression library, which adds a Swift package to it. The library's files are unchanged.
+This is [SwiftDuet](https://swiftduet.github.io)'s fork of [LZ4](https://github.com/lz4/lz4), Yann Collet's lossless compression library, which adds a Swift package to it. The library's files are unchanged.
 
 The package has the library `LZ4`, with LZ4's block format and its high-compression compressor (`lib/lz4.c` and `lib/lz4hc.c`), for macOS, Windows and Linux. Add it to a package with:
 
